@@ -1,0 +1,14 @@
+export { default as Heros } from './Heros';
+export { default as Explore } from './Explore';
+export { default as About } from './About';
+export { default as WhyUs } from './WhyUs';
+export { default as Trust } from './Trust';
+export { default as Footer } from './Footer';
+export { default as Header } from './Header';
+export { default as SmartHeader } from './SmartHeader';
+export { default as ContactForm } from './ContactForm';
+export { default as ContactAnimation } from './ContactAnimation';
+export { default as ContactInfo } from './ContactInfo';
+export { default as Notification } from './Notification';
+export { default as PlanCard } from './PlanCard';
+export { default as PlanModal } from './PlanModal';

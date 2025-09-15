@@ -4,24 +4,36 @@
   "private": true,
   "scripts": {
     "dev": "next dev --turbopack",
-    "build": "next build --turbopack",
+    "build": "next build",
+    "build:static": "next build",
+    "export": "next export",
+    "deploy": "npm run build && npm run export",
+    "build:production": "NODE_ENV=production next build",
+    "build:hostinger": "NODE_ENV=production NEXT_PUBLIC_SUPABASE_URL=https://xmfkvyrpwoyajymfylpx.supabase.co NEXT_PUBLIC_SUPABASE_ANON_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InhtZmt2eXJwd295YWp5bWZ5bHB4Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTcxNjYzNjMsImV4cCI6MjA3Mjc0MjM2M30.uT2ymfOjXWtH6Z8iERmEbdaLOHvBygfjCksrFeuYOEM NEXT_PUBLIC_APP_URL=https://sentienteduai.com next build",
+    "build:hostinger:full": "npm run build:hostinger && echo 'Build complete! Upload out/ directory to Hostinger public_html'",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "test": "echo \"Run tests at /test page\" && exit 0"
   },
   "dependencies": {
+    "@supabase/auth-helpers-nextjs": "^0.10.0",
+    "@supabase/supabase-js": "^2.57.4",
+    "dotenv": "^17.2.2",
+    "gsap": "^3.13.0",
+    "lottie-react": "^2.4.1",
+    "next": "15.5.2",
     "react": "19.1.0",
-    "react-dom": "19.1.0",
-    "next": "15.5.2"
+    "react-dom": "19.1.0"
   },
   "devDependencies": {
-    "typescript": "^5",
+    "@eslint/eslintrc": "^3",
+    "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
-    "@tailwindcss/postcss": "^4",
-    "tailwindcss": "^4",
     "eslint": "^9",
     "eslint-config-next": "15.5.2",
-    "@eslint/eslintrc": "^3"
+    "tailwindcss": "^4",
+    "typescript": "^5"
   }
 }
